@@ -1,0 +1,7 @@
+# xrc8-2f9365
+*.log
+vendor/
+bin/
+Thumbs.db
+*.out
+# tba6-8051
