@@ -1,0 +1,8 @@
+{
+  "name": "gorilla-tag-software",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "umrg-2c23"
+}
